@@ -1,0 +1,6 @@
+com\revcart\analytics\repository\OrderAnalyticsRepository.class
+com\revcart\analytics\controller\AnalyticsController.class
+com\revcart\analytics\service\MongoAnalyticsService.class
+com\revcart\analytics\AnalyticsServiceApplication.class
+com\revcart\analytics\entity\OrderAnalytics.class
+com\revcart\analytics\service\AnalyticsService.class

@@ -1,0 +1,6 @@
+D:\RevCart-Microservices\backend-services\analytics-service\src\main\java\com\revcart\analytics\AnalyticsServiceApplication.java
+D:\RevCart-Microservices\backend-services\analytics-service\src\main\java\com\revcart\analytics\controller\AnalyticsController.java
+D:\RevCart-Microservices\backend-services\analytics-service\src\main\java\com\revcart\analytics\entity\OrderAnalytics.java
+D:\RevCart-Microservices\backend-services\analytics-service\src\main\java\com\revcart\analytics\repository\OrderAnalyticsRepository.java
+D:\RevCart-Microservices\backend-services\analytics-service\src\main\java\com\revcart\analytics\service\AnalyticsService.java
+D:\RevCart-Microservices\backend-services\analytics-service\src\main\java\com\revcart\analytics\service\MongoAnalyticsService.java
